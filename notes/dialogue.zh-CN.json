@@ -1,0 +1,2609 @@
+{
+  "schema_version": "1.0.0",
+  "locale": "zh-CN",
+  "notes": "原创娱乐文案；hero_id 为待映射的稳定英文别名，不保证匹配现有 API。战术触发必须由独立引擎确认。",
+  "entries": [
+    {
+      "id": "hero_draw.ana.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ana"
+      },
+      "text": "激素有了，等一个人。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ana.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ana"
+      },
+      "text": "回头一下，安娜还在。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ana.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ana"
+      },
+      "text": "这一把记得给奶留条枪线。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mercy.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mercy"
+      },
+      "text": "先牵谁呢？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mercy.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mercy"
+      },
+      "text": "复活有冷却，友谊没有。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mercy.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mercy"
+      },
+      "text": "有合适的机会再拉，不急。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lucio.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lucio"
+      },
+      "text": "走走走。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lucio.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lucio"
+      },
+      "text": "集合了就加速。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lucio.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lucio"
+      },
+      "text": "这把交通条件不错。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zenyatta.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zenyatta"
+      },
+      "text": "球给你了，剩下的看你。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zenyatta.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zenyatta"
+      },
+      "text": "有人看一眼和尚吗？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zenyatta.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zenyatta"
+      },
+      "text": "有缘就在视野里见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.kiriko.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "kiriko"
+      },
+      "text": "铃先留着。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.kiriko.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "kiriko"
+      },
+      "text": "进去可以，记得给我留个落脚点。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.kiriko.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "kiriko"
+      },
+      "text": "这把有铃，别太有铃。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.moira.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "moira"
+      },
+      "text": "黄的紫的都带了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.moira.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "moira"
+      },
+      "text": "球已经过去了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.moira.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "moira"
+      },
+      "text": "先一起进去，再一起出来。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.baptiste.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "baptiste"
+      },
+      "text": "灯还在，先别急。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.baptiste.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "baptiste"
+      },
+      "text": "找个大家都能吃到奶的位置。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.baptiste.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "baptiste"
+      },
+      "text": "高台见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.brigitte.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "brigitte"
+      },
+      "text": "后排今天有人陪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.brigitte.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "brigitte"
+      },
+      "text": "等他们过来。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.brigitte.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "brigitte"
+      },
+      "text": "先保住身边的人。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lifeweaver.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lifeweaver"
+      },
+      "text": "有事可以拉你一把。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lifeweaver.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lifeweaver"
+      },
+      "text": "花台准备好了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.lifeweaver.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "lifeweaver"
+      },
+      "text": "想进去之前可以先打声招呼。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.illari.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "illari"
+      },
+      "text": "先找个地方放塔。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.illari.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "illari"
+      },
+      "text": "治疗点已就位。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.illari.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "illari"
+      },
+      "text": "别把塔忘了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.juno.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "juno"
+      },
+      "text": "圈放好了，走吧。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.juno.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "juno"
+      },
+      "text": "今天一起走快一点。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.juno.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "juno"
+      },
+      "text": "地上天上都看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reinhardt.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reinhardt"
+      },
+      "text": "等一个愿意一起进去的人。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reinhardt.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reinhardt"
+      },
+      "text": "盾和锤都带了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reinhardt.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reinhardt"
+      },
+      "text": "这把先找个近一点的地方打。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.doomfist.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "doomfist"
+      },
+      "text": "进去的路线有了，出来的也想一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.doomfist.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "doomfist"
+      },
+      "text": "你先标个点，我们一起。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.doomfist.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "doomfist"
+      },
+      "text": "等个技能再走。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.wrecking-ball.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "wrecking-ball"
+      },
+      "text": "一会儿见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.wrecking-ball.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "wrecking-ball"
+      },
+      "text": "路线比较自由。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.wrecking-ball.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "wrecking-ball"
+      },
+      "text": "集合地点先定一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.winston.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "winston"
+      },
+      "text": "跳之前看一下大家在哪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.winston.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "winston"
+      },
+      "text": "找个高台聊聊。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.winston.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "winston"
+      },
+      "text": "这把有机会一起跳。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.dva.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "dva"
+      },
+      "text": "矩阵先留一点。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.dva.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "dva"
+      },
+      "text": "高台有人去看了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.dva.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "dva"
+      },
+      "text": "有事可以飞回来。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sigma.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sigma"
+      },
+      "text": "先找条舒服的枪线。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sigma.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sigma"
+      },
+      "text": "不急，慢慢往前。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sigma.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sigma"
+      },
+      "text": "这把可以保持一点距离。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mauga.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mauga"
+      },
+      "text": "这把记得看看血条。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mauga.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mauga"
+      },
+      "text": "近一点就有机会。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mauga.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mauga"
+      },
+      "text": "有奶的话，毛加会很开心。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.orisa.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "orisa"
+      },
+      "text": "先把位置站住。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.orisa.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "orisa"
+      },
+      "text": "不着急往里走。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.orisa.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "orisa"
+      },
+      "text": "这把正面有人。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zarya.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zarya"
+      },
+      "text": "泡泡先商量一下给谁。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zarya.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zarya"
+      },
+      "text": "等个能量。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.zarya.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "zarya"
+      },
+      "text": "一起走比较舒服。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ramattra.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ramattra"
+      },
+      "text": "先远后近，也不是不行。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ramattra.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ramattra"
+      },
+      "text": "等一个合适的变身时间。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ramattra.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ramattra"
+      },
+      "text": "今天有两种打法。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junker-queen.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junker-queen"
+      },
+      "text": "喊了就一起走。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junker-queen.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junker-queen"
+      },
+      "text": "近距离见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junker-queen.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junker-queen"
+      },
+      "text": "这把可以打得很热闹。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.roadhog.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "roadhog"
+      },
+      "text": "等一个有缘人。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.roadhog.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "roadhog"
+      },
+      "text": "钩到再说。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.roadhog.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "roadhog"
+      },
+      "text": "先找个舒服的拐角。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.genji.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "genji"
+      },
+      "text": "等一个激素，也等一个机会。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.genji.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "genji"
+      },
+      "text": "先看看谁跟你一起进。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.genji.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "genji"
+      },
+      "text": "刀先攒着。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.echo.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "echo"
+      },
+      "text": "上面看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.echo.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "echo"
+      },
+      "text": "这把还可以临时体验别的英雄。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.echo.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "echo"
+      },
+      "text": "飞之前看一下奶在哪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.pharah.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "pharah"
+      },
+      "text": "天上见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.pharah.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "pharah"
+      },
+      "text": "有天使吗？没有也先看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.pharah.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "pharah"
+      },
+      "text": "找个能安全落地的地方。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.widowmaker.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "widowmaker"
+      },
+      "text": "等一个手感。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.widowmaker.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "widowmaker"
+      },
+      "text": "第一枪先找感觉。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.widowmaker.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "widowmaker"
+      },
+      "text": "这把找条好枪线。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.hanzo.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "hanzo"
+      },
+      "text": "先探一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.hanzo.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "hanzo"
+      },
+      "text": "等个拐角。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.hanzo.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "hanzo"
+      },
+      "text": "龙的路线可以先商量。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.cassidy.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "cassidy"
+      },
+      "text": "这把有长枪了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.cassidy.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "cassidy"
+      },
+      "text": "先照顾一下附近的队友。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.cassidy.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "cassidy"
+      },
+      "text": "找个舒服的距离。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ashe.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ashe"
+      },
+      "text": "高台有位置吗？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ashe.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ashe"
+      },
+      "text": "鲍勃也算有事做了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.ashe.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "ashe"
+      },
+      "text": "先找条枪线。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.soldier-76.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "soldier-76"
+      },
+      "text": "能跑，有奶站。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.soldier-76.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "soldier-76"
+      },
+      "text": "高台见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.soldier-76.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "soldier-76"
+      },
+      "text": "这把比较好解释。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sojourn.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sojourn"
+      },
+      "text": "先攒一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sojourn.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sojourn"
+      },
+      "text": "等一枪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sojourn.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sojourn"
+      },
+      "text": "滑过去之前看一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reaper.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reaper"
+      },
+      "text": "过去了就能打。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reaper.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reaper"
+      },
+      "text": "先找个近一点的入口。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.reaper.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "reaper"
+      },
+      "text": "这把比较喜欢拐角。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mei.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mei"
+      },
+      "text": "墙先商量一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mei.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mei"
+      },
+      "text": "有路，暂时。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.mei.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "mei"
+      },
+      "text": "这把可以自己决定哪条路是路。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.symmetra.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "symmetra"
+      },
+      "text": "传送门都开了，给个面子。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.symmetra.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "symmetra"
+      },
+      "text": "这把的快捷方式由你提供。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.symmetra.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "symmetra"
+      },
+      "text": "可以不走，但至少看一眼传送门。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.torbjorn.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "torbjorn"
+      },
+      "text": "五排，附赠一个不用进语音的。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.torbjorn.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "torbjorn"
+      },
+      "text": "先给炮台找个位置。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.torbjorn.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "torbjorn"
+      },
+      "text": "至少炮台知道自己在哪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.tracer.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "tracer"
+      },
+      "text": "先去看看，等会回来。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.tracer.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "tracer"
+      },
+      "text": "这把路线比较多。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.tracer.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "tracer"
+      },
+      "text": "闪现留一个回家。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sombra.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sombra"
+      },
+      "text": "先看一眼对面在哪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sombra.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sombra"
+      },
+      "text": "有消息记得说一声。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.sombra.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "sombra"
+      },
+      "text": "找个大家都能跟上的机会。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junkrat.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junkrat"
+      },
+      "text": "先往拐角看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junkrat.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junkrat"
+      },
+      "text": "这把地形很重要。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.junkrat.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "junkrat"
+      },
+      "text": "有些角度可以试一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.bastion.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "bastion"
+      },
+      "text": "等一个合适的输出窗口。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.bastion.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "bastion"
+      },
+      "text": "这把火力有了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.bastion.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "bastion"
+      },
+      "text": "变形之前先找掩体。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.venture.01",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "venture"
+      },
+      "text": "地下见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.venture.02",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "venture"
+      },
+      "text": "先找个能出来的位置。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.venture.03",
+      "event": "hero_draw",
+      "conditions": {
+        "hero_id": "venture"
+      },
+      "text": "进场时间约一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.fallback.01",
+      "event": "hero_draw",
+      "conditions": {},
+      "text": "今天就试试这个。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.fallback.02",
+      "event": "hero_draw",
+      "conditions": {},
+      "text": "先打一把看看。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.fallback.03",
+      "event": "hero_draw",
+      "conditions": {},
+      "text": "抽到了，交给你了。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "hero_draw.fallback.04",
+      "event": "hero_draw",
+      "conditions": {},
+      "text": "这把有说法。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.short_range_long_sightlines.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "short_range_long_sightlines"
+      },
+      "text": "能玩，过去了就能玩。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.short_range_long_sightlines.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "short_range_long_sightlines"
+      },
+      "text": "对面和我们之间还有一张地图。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.short_range_long_sightlines.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "short_range_long_sightlines"
+      },
+      "text": "要不等个国王大道？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.short_range_long_sightlines.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "short_range_long_sightlines"
+      },
+      "text": "近距离挺强的，先想想怎么过去。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.objective_assignment_needed.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "objective_assignment_needed"
+      },
+      "text": "所以谁推车？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.objective_assignment_needed.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "objective_assignment_needed"
+      },
+      "text": "车上见，具体谁先到再说。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.objective_assignment_needed.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "objective_assignment_needed"
+      },
+      "text": "先商量一下谁留点。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.objective_assignment_needed.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "objective_assignment_needed"
+      },
+      "text": "目标点也需要一点陪伴。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.healing_access_gap.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "healing_access_gap"
+      },
+      "text": "奶是有的，能不能奶到另说。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.healing_access_gap.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "healing_access_gap"
+      },
+      "text": "进去之前看一眼奶的位置。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.healing_access_gap.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "healing_access_gap"
+      },
+      "text": "大家尽量在同一张图上吃到奶。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.healing_access_gap.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "healing_access_gap"
+      },
+      "text": "回头看看，奶还在。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.high_sustain_demand.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "high_sustain_demand"
+      },
+      "text": "这把奶可能比较忙。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.high_sustain_demand.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "high_sustain_demand"
+      },
+      "text": "前排血条值得多看两眼。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.high_sustain_demand.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "high_sustain_demand"
+      },
+      "text": "有输出机会，也记得留点资源。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.mixed_engagement_timing.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "mixed_engagement_timing"
+      },
+      "text": "都有思路，就是时间不太一样。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.mixed_engagement_timing.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "mixed_engagement_timing"
+      },
+      "text": "一起进去的话，这套有东西。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.mixed_engagement_timing.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "mixed_engagement_timing"
+      },
+      "text": "先约一个进场时间。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.mixed_engagement_timing.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "mixed_engagement_timing"
+      },
+      "text": "能打，别分批到。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.aerial_support_coverage.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "aerial_support_coverage"
+      },
+      "text": "天上地上都照顾一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.aerial_support_coverage.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "aerial_support_coverage"
+      },
+      "text": "双飞有机会，地上的也别忘了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.aerial_support_coverage.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "aerial_support_coverage"
+      },
+      "text": "天使今天可能挺忙。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_range_options.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_range_options"
+      },
+      "text": "五个人凑不出一把长枪。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_range_options.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_range_options"
+      },
+      "text": "近一点就舒服了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_range_options.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_range_options"
+      },
+      "text": "有条件的话补个远程选项。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_entry_options.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_entry_options"
+      },
+      "text": "火力够了，先看看怎么进去。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_entry_options.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_entry_options"
+      },
+      "text": "远处打得挺舒服，点里见。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.limited_entry_options.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "limited_entry_options"
+      },
+      "text": "有机会再往前走。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.backline_vulnerability.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "backline_vulnerability"
+      },
+      "text": "后排两位互相照顾一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.backline_vulnerability.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "backline_vulnerability"
+      },
+      "text": "有空回头看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.backline_vulnerability.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "backline_vulnerability"
+      },
+      "text": "对面要是来后排，记得说一声。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.coherent_comp.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "coherent_comp"
+      },
+      "text": "这套还真行。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.coherent_comp.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "coherent_comp"
+      },
+      "text": "这套不用研究，直接打。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.coherent_comp.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "coherent_comp"
+      },
+      "text": "能。真能。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.coherent_comp.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "coherent_comp"
+      },
+      "text": "没什么需要特别提醒的。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unusual_viable_comp.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "等一下，好像真能打。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unusual_viable_comp.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "先别换，我想看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unusual_viable_comp.03",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "有东西，就是得商量一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unusual_viable_comp.04",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "不常见，但也不是没道理。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unknown.01",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unknown"
+      },
+      "text": "先打一把看看。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.unknown.02",
+      "event": "composition_review",
+      "conditions": {
+        "finding_id": "unknown"
+      },
+      "text": "暂时不好说，地图和打法都有影响。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "composition_review.fallback.01",
+      "event": "composition_review",
+      "conditions": {},
+      "text": "能玩。具体怎么打，得看这把。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.1.01",
+      "event": "loss_streak",
+      "conditions": {
+        "loss_streak": 1
+      },
+      "text": "高手不赢第一把。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.1.02",
+      "event": "loss_streak",
+      "conditions": {
+        "loss_streak": 1
+      },
+      "text": "第一把先找找感觉。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.2.01",
+      "event": "loss_streak",
+      "conditions": {
+        "loss_streak": 2
+      },
+      "text": "高手不赢前两把。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.3.01",
+      "event": "loss_streak",
+      "conditions": {
+        "loss_streak": 3
+      },
+      "text": "高手不赢前三把。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.four_plus.01",
+      "event": "loss_streak",
+      "conditions": {
+        "min_loss_streak": 4
+      },
+      "text": "前三把是热身。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.four_plus.02",
+      "event": "loss_streak",
+      "conditions": {
+        "min_loss_streak": 4
+      },
+      "text": "等一个国王大道。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.four_plus.03",
+      "event": "loss_streak",
+      "conditions": {
+        "min_loss_streak": 4
+      },
+      "text": "下一把有说法。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.four_plus.04",
+      "event": "loss_streak",
+      "conditions": {
+        "min_loss_streak": 4
+      },
+      "text": "刚才那把是上一把的事了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "loss_streak.four_plus.05",
+      "event": "loss_streak",
+      "conditions": {
+        "min_loss_streak": 4
+      },
+      "text": "今天还有明天。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.general.01",
+      "event": "match_loss",
+      "conditions": {},
+      "text": "没事，下把见。",
+      "priority": 30,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.general.02",
+      "event": "match_loss",
+      "conditions": {},
+      "text": "这把先放这儿。",
+      "priority": 30,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.general.03",
+      "event": "match_loss",
+      "conditions": {},
+      "text": "也有可能是对面打得好。",
+      "priority": 30,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.general.04",
+      "event": "match_loss",
+      "conditions": {},
+      "text": "下把换个思路试试。",
+      "priority": 30,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.general.05",
+      "event": "match_loss",
+      "conditions": {},
+      "text": "今天的数据还没打完呢。",
+      "priority": 30,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.general.01",
+      "event": "match_win",
+      "conditions": {},
+      "text": "可以啊。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.general.02",
+      "event": "match_win",
+      "conditions": {},
+      "text": "这套可以记一下。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.general.03",
+      "event": "match_win",
+      "conditions": {},
+      "text": "有说法。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.general.04",
+      "event": "match_win",
+      "conditions": {},
+      "text": "好，那刚才的理论先放一放。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.general.05",
+      "event": "match_win",
+      "conditions": {},
+      "text": "赢了就行。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.after_losses.01",
+      "event": "match_win",
+      "conditions": {
+        "min_previous_loss_streak": 3
+      },
+      "text": "前面都是热身。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.after_losses.02",
+      "event": "match_win",
+      "conditions": {
+        "min_previous_loss_streak": 3
+      },
+      "text": "终于轮到我们了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.after_losses.03",
+      "event": "match_win",
+      "conditions": {
+        "min_previous_loss_streak": 3
+      },
+      "text": "现在可以宣布手感回来了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.unexpected.01",
+      "event": "match_win",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "行，当我没说。",
+      "priority": 85,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.unexpected.02",
+      "event": "match_win",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "保存一下，下次不一定复刻。",
+      "priority": 85,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_win.unexpected.03",
+      "event": "match_win",
+      "conditions": {
+        "finding_id": "unusual_viable_comp"
+      },
+      "text": "这套值得再看一眼。",
+      "priority": 85,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "queue.general.01",
+      "event": "queue",
+      "conditions": {},
+      "text": "等一个国王大道。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "queue.general.02",
+      "event": "queue",
+      "conditions": {},
+      "text": "随机一个国王大道，谢谢。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "queue.general.03",
+      "event": "queue",
+      "conditions": {},
+      "text": "下一把有说法。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "queue.general.04",
+      "event": "queue",
+      "conditions": {},
+      "text": "地图交给缘分。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "queue.general.05",
+      "event": "queue",
+      "conditions": {},
+      "text": "先排着。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "map_reveal.kings_row.01",
+      "event": "map_reveal",
+      "conditions": {
+        "map_id": "kings-row"
+      },
+      "text": "来了来了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "map_reveal.kings_row.02",
+      "event": "map_reveal",
+      "conditions": {
+        "map_id": "kings-row"
+      },
+      "text": "等到了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "map_reveal.kings_row.03",
+      "event": "map_reveal",
+      "conditions": {
+        "map_id": "kings-row"
+      },
+      "text": "国王大道，今天总算见面了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.kings_row.01",
+      "event": "match_loss",
+      "conditions": {
+        "map_id": "kings-row"
+      },
+      "text": "要不下次再等一个国王大道？",
+      "priority": 75,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "match_loss.kings_row.02",
+      "event": "match_loss",
+      "conditions": {
+        "map_id": "kings-row"
+      },
+      "text": "国王大道也有状态不好的时候。",
+      "priority": 75,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "reroll.many.01",
+      "event": "reroll",
+      "conditions": {
+        "min_reroll_count": 4
+      },
+      "text": "你心里是不是已经有人选了？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "reroll.many.02",
+      "event": "reroll",
+      "conditions": {
+        "min_reroll_count": 4
+      },
+      "text": "不满意可以直接选的。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "reroll.many.03",
+      "event": "reroll",
+      "conditions": {
+        "min_reroll_count": 4
+      },
+      "text": "要不你说个名字？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "lock.all.01",
+      "event": "lock",
+      "conditions": {
+        "all_slots_locked": true
+      },
+      "text": "那还抽吗？",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "lock.all.02",
+      "event": "lock",
+      "conditions": {
+        "all_slots_locked": true
+      },
+      "text": "好，阵容已经定了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "lock.general.01",
+      "event": "lock",
+      "conditions": {},
+      "text": "好，这个留着。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "lock.general.02",
+      "event": "lock",
+      "conditions": {},
+      "text": "已保留，其他人交给我。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.hero.01",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "hero"
+      },
+      "text": "本局友情出演：{hero_name}。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.hero.02",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "hero"
+      },
+      "text": "这口锅先借你拿一下。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.hero.03",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "hero"
+      },
+      "text": "临时持锅人：{hero_name}。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.randomizer.01",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "randomizer"
+      },
+      "text": "这把是我抽的，算我的。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.randomizer.02",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "randomizer"
+      },
+      "text": "抽卡器主动认领。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.map.01",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "map"
+      },
+      "text": "要不怪地图吧。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.map.02",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "map"
+      },
+      "text": "这张图先记一笔。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.payload.01",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "payload"
+      },
+      "text": "它但凡能自己走两步。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.payload.02",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "payload"
+      },
+      "text": "这车也挺不容易的。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.none.01",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "none"
+      },
+      "text": "这口锅先放着。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.none.02",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "none"
+      },
+      "text": "阵容没什么明显问题，先查到这吧。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame.none.03",
+      "event": "blame",
+      "conditions": {
+        "recipient_type": "none"
+      },
+      "text": "五个人都可以下班了。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame_footer.general.01",
+      "event": "blame_footer",
+      "conditions": {},
+      "text": "不过也不一定非得你换。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame_footer.general.02",
+      "event": "blame_footer",
+      "conditions": {},
+      "text": "阵容是一起选的。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame_footer.general.03",
+      "event": "blame_footer",
+      "conditions": {},
+      "text": "这口锅不带进下一把。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "blame_footer.general.04",
+      "event": "blame_footer",
+      "conditions": {},
+      "text": "只看英雄选择，不看实际操作。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.first.01",
+      "event": "appeal",
+      "conditions": {
+        "appeal_count": 1
+      },
+      "text": "也是，另外四个人当时都在。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.first.02",
+      "event": "appeal",
+      "conditions": {
+        "appeal_count": 1
+      },
+      "text": "有道理，换了也不保证赢。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.first.03",
+      "event": "appeal",
+      "conditions": {
+        "appeal_count": 1
+      },
+      "text": "收到，这口锅先收回来。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.final.01",
+      "event": "appeal",
+      "conditions": {
+        "min_appeal_count": 2
+      },
+      "text": "全员无责，下一把。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.final.02",
+      "event": "appeal",
+      "conditions": {
+        "min_appeal_count": 2
+      },
+      "text": "撤回提名。地图也不用解释了。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "appeal.final.03",
+      "event": "appeal",
+      "conditions": {
+        "min_appeal_count": 2
+      },
+      "text": "好了，锅归抽卡器。",
+      "priority": 80,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "exit.general.01",
+      "event": "exit",
+      "conditions": {},
+      "text": "下次见。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "exit.general.02",
+      "event": "exit",
+      "conditions": {},
+      "text": "明天再赢，来得及。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "exit.general.03",
+      "event": "exit",
+      "conditions": {},
+      "text": "国王大道留到下次。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "exit.general.04",
+      "event": "exit",
+      "conditions": {},
+      "text": "今天就到这儿。",
+      "priority": 50,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "idle.late.01",
+      "event": "idle",
+      "conditions": {
+        "local_hour_range": [
+          2,
+          5
+        ]
+      },
+      "text": "最后一把了吧？",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "idle.late.02",
+      "event": "idle",
+      "conditions": {
+        "local_hour_range": [
+          2,
+          5
+        ]
+      },
+      "text": "今天也挺晚了，想休息就休息。",
+      "priority": 70,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "idle.general.01",
+      "event": "idle",
+      "conditions": {},
+      "text": "来了？",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "idle.general.02",
+      "event": "idle",
+      "conditions": {},
+      "text": "在呢。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    },
+    {
+      "id": "idle.general.03",
+      "event": "idle",
+      "conditions": {},
+      "text": "想抽就点我。",
+      "priority": 10,
+      "weight": 1,
+      "cooldown_events": 8
+    }
+  ]
+}

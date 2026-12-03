@@ -1,0 +1,780 @@
+{
+ "schema": 1,
+ "syncedAt": "2026-12-03T01:57:29.940Z",
+ "source": "https://overfast-api.tekrop.fr/maps",
+ "items": [
+  {
+   "key": "aatlis",
+   "name": "Aatlis",
+   "gamemodes": [
+    "flashpoint"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/aatlis.jpg",
+   "location": "Morocco",
+   "country_code": "MA",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "antarctic-peninsula",
+   "name": "Antarctic Peninsula",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/antarctic-peninsula.jpg",
+   "location": "Antarctica",
+   "country_code": "AQ",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "anubis",
+   "name": "Temple of Anubis",
+   "gamemodes": [
+    "assault"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/anubis.jpg",
+   "location": "Giza Plateau, Egypt",
+   "country_code": "EG",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "arena-victoriae",
+   "name": "Arena Victoriae",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/arena-victoriae.jpg",
+   "location": "Colosseo, Rome, Italy",
+   "country_code": "IT",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Ayutthaya",
+   "gamemodes": [
+    "capture-the-flag"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/ayutthaya.jpg",
+   "location": "Thailand",
+   "country_code": "TH",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "black-forest",
+   "name": "Black Forest",
+   "gamemodes": [
+    "elimination"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/black-forest.jpg",
+   "location": "Germany",
+   "country_code": "DE",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "blizzard-world",
+   "name": "Blizzard World",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/blizzard-world.jpg",
+   "location": "Irvine, California, United States",
+   "country_code": "US",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "busan",
+   "name": "Busan",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/busan.jpg",
+   "location": "South Korea",
+   "country_code": "KR",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "castillo",
+   "name": "Castillo",
+   "gamemodes": [
+    "elimination"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/castillo.jpg",
+   "location": "Mexico",
+   "country_code": "MX",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "chateau-guillard",
+   "name": "Château Guillard",
+   "gamemodes": [
+    "deathmatch",
+    "team-deathmatch"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/chateau-guillard.jpg",
+   "location": "Annecy, France",
+   "country_code": "FR",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "circuit-royal",
+   "name": "Circuit Royal",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/circuit-royal.jpg",
+   "location": "Monte Carlo, Monaco",
+   "country_code": "MC",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "colosseo",
+   "name": "Colosseo",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/colosseo.jpg",
+   "location": "Rome, Italy",
+   "country_code": "IT",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "dorado",
+   "name": "Dorado",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/dorado.jpg",
+   "location": "Mexico",
+   "country_code": "MX",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "ecopoint-antarctica",
+   "name": "Ecopoint: Antarctica",
+   "gamemodes": [
+    "elimination"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/ecopoint-antarctica.jpg",
+   "location": "Antarctica",
+   "country_code": "AQ",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "eichenwalde",
+   "name": "Eichenwalde",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/eichenwalde.jpg",
+   "location": "Stuttgart, Germany",
+   "country_code": "DE",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "esperanca",
+   "name": "Esperança",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/esperanca.jpg",
+   "location": "Portugal",
+   "country_code": "PT",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "gogadoro",
+   "name": "Gogadoro",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/gogadoro.jpg",
+   "location": "Busan, South Korea",
+   "country_code": "KR",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "grimsvotn",
+   "name": "Grímsvötn",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/grimsvotn.jpg",
+   "location": "Iceland",
+   "country_code": "IS",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "hanamura",
+   "name": "Hanamura",
+   "gamemodes": [
+    "assault"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/hanamura.jpg",
+   "location": "Tokyo, Japan",
+   "country_code": "JP",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "hanaoka",
+   "name": "Hanaoka",
+   "gamemodes": [
+    "clash"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/hanaoka.jpg",
+   "location": "Tokyo, Japan",
+   "country_code": "JP",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "havana",
+   "name": "Havana",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/havana.jpg",
+   "location": "Havana, Cuba",
+   "country_code": "CU",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "hollywood",
+   "name": "Hollywood",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/hollywood.jpg",
+   "location": "Los Angeles, United States",
+   "country_code": "US",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "horizon",
+   "name": "Horizon Lunar Colony",
+   "gamemodes": [
+    "assault"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/horizon.jpg",
+   "location": "Earth's moon",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "ilios",
+   "name": "Ilios",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/ilios.jpg",
+   "location": "Greece",
+   "country_code": "GR",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "junkertown",
+   "name": "Junkertown",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/junkertown.jpg",
+   "location": "Central Australia",
+   "country_code": "AU",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "lijiang-tower",
+   "name": "Lijiang Tower",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/lijiang-tower.jpg",
+   "location": "China",
+   "country_code": "CN",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "kanezaka",
+   "name": "Kanezaka",
+   "gamemodes": [
+    "deathmatch",
+    "team-deathmatch"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/kanezaka.jpg",
+   "location": "Tokyo, Japan",
+   "country_code": "JP",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "kings-row",
+   "name": "King’s Row",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/kings-row.jpg",
+   "location": "London, United Kingdom",
+   "country_code": "UK",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "malevento",
+   "name": "Malevento",
+   "gamemodes": [
+    "deathmatch",
+    "team-deathmatch"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/malevento.jpg",
+   "location": "Italy",
+   "country_code": "IT",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "midtown",
+   "name": "Midtown",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/midtown.jpg",
+   "location": "New York, United States",
+   "country_code": "US",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "necropolis",
+   "name": "Necropolis",
+   "gamemodes": [
+    "elimination"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/necropolis.jpg",
+   "location": "Egypt",
+   "country_code": "EG",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "nepal",
+   "name": "Nepal",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/nepal.jpg",
+   "location": "Nepal",
+   "country_code": "NP",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "neon-junction",
+   "name": "Neon Junction",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/neon-junction.jpg",
+   "location": "Japan",
+   "country_code": "JP",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "new-junk-city",
+   "name": "New Junk City",
+   "gamemodes": [
+    "flashpoint"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/new-junk-city.jpg",
+   "location": "Central Australia",
+   "country_code": "AU",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "new-queen-street",
+   "name": "New Queen Street",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/new-queen-street.jpg",
+   "location": "Toronto, Canada",
+   "country_code": "CA",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "numbani",
+   "name": "Numbani",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/numbani.jpg",
+   "location": "Numbani (near Nigeria)",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "oasis",
+   "name": "Oasis",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/oasis.jpg",
+   "location": "Iraq",
+   "country_code": "IQ",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "paraiso",
+   "name": "Paraíso",
+   "gamemodes": [
+    "hybrid"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/paraiso.jpg",
+   "location": "Rio de Janeiro, Brazil",
+   "country_code": "BR",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "paris",
+   "name": "Paris",
+   "gamemodes": [
+    "assault"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/paris.jpg",
+   "location": "Paris, France",
+   "country_code": "FR",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "petra",
+   "name": "Petra",
+   "gamemodes": [
+    "deathmatch",
+    "team-deathmatch"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/petra.jpg",
+   "location": "Southern Jordan",
+   "country_code": "JO",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "place-lacroix",
+   "name": "Place Lacroix",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/place-lacroix.jpg",
+   "location": "Paris, France",
+   "country_code": "FR",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "powder-keg-mine",
+   "name": "Powder Keg Mine",
+   "gamemodes": [
+    "payload-race"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/powder-keg-mine.jpg",
+   "location": "Deadlock Gorge, Arizona, United States",
+   "country_code": "US",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "practice-range",
+   "name": "Practice Range",
+   "gamemodes": [
+    "practice-range"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/practice-range.jpg",
+   "location": "Swiss HQ",
+   "country_code": "CH",
+   "uses": [
+    "training"
+   ]
+  },
+  {
+   "key": "redwood-dam",
+   "name": "Redwood Dam",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/redwood-dam.jpg",
+   "location": "Gibraltar",
+   "country_code": "GI",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "rialto",
+   "name": "Rialto",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/rialto.jpg",
+   "location": "Venice, Italy",
+   "country_code": "IT",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "route-66",
+   "name": "Route 66",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/route-66.jpg",
+   "location": "Albuquerque, New Mexico, United States",
+   "country_code": "US",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "runasapi",
+   "name": "Runasapi",
+   "gamemodes": [
+    "push"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/runasapi.jpg",
+   "location": "Peru",
+   "country_code": "PE",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "samoa",
+   "name": "Samoa",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/samoa.jpg",
+   "location": "Samoa",
+   "country_code": "WS",
+   "uses": [
+    "standard",
+    "stadium"
+   ]
+  },
+  {
+   "key": "shambali-monastery",
+   "name": "Shambali Monastery",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/shambali-monastery.jpg",
+   "location": "Nepal",
+   "country_code": "NP",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "suravasa",
+   "name": "Suravasa",
+   "gamemodes": [
+    "flashpoint"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/suravasa.jpg",
+   "location": "India",
+   "country_code": "IN",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "thames-district",
+   "name": "Thames District",
+   "gamemodes": [
+    "payload-race"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/thames-district.jpg",
+   "location": "London, United Kingdom",
+   "country_code": "UK",
+   "uses": [
+    "stadium"
+   ]
+  },
+  {
+   "key": "throne-of-anubis",
+   "name": "Throne of Anubis",
+   "gamemodes": [
+    "clash"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/throne-of-anubis.jpg",
+   "location": "Giza Plateau, Egypt",
+   "country_code": "EG",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "volskaya",
+   "name": "Volskaya Industries",
+   "gamemodes": [
+    "assault"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/volskaya.jpg",
+   "location": "St. Petersburg, Russia",
+   "country_code": "RU",
+   "uses": [
+    "arcade"
+   ]
+  },
+  {
+   "key": "watchpoint-gibraltar",
+   "name": "Watchpoint: Gibraltar",
+   "gamemodes": [
+    "escort"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/watchpoint-gibraltar.jpg",
+   "location": "Gibraltar",
+   "country_code": "GI",
+   "uses": [
+    "standard"
+   ]
+  },
+  {
+   "key": "workshop-chamber",
+   "name": "Workshop Chamber",
+   "gamemodes": [
+    "workshop"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/workshop-chamber.jpg",
+   "location": "Earth",
+   "uses": [
+    "workshop"
+   ]
+  },
+  {
+   "key": "workshop-expanse",
+   "name": "Workshop Expanse",
+   "gamemodes": [
+    "workshop"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/workshop-expanse.jpg",
+   "location": "Earth",
+   "uses": [
+    "workshop"
+   ]
+  },
+  {
+   "key": "workshop-green-screen",
+   "name": "Workshop Green Screen",
+   "gamemodes": [
+    "workshop"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/workshop-green-screen.jpg",
+   "location": "Earth",
+   "uses": [
+    "workshop"
+   ]
+  },
+  {
+   "key": "workshop-island",
+   "name": "Workshop Island",
+   "gamemodes": [
+    "workshop"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/workshop-island.jpg",
+   "location": "Earth",
+   "uses": [
+    "workshop"
+   ]
+  },
+  {
+   "key": "wuxing-university",
+   "name": "Wuxing University",
+   "gamemodes": [
+    "control"
+   ],
+   "screenshot": "https://overfast-api.tekrop.fr/static/maps/wuxing-university.jpg",
+   "location": "Chengdu, Sichuan, China",
+   "country_code": "CN",
+   "uses": [
+    "stadium"
+   ]
+  }
+ ]
+}

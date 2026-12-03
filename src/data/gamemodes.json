@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "syncedAt": "2026-12-03T01:57:29.940Z",
+ "source": "https://overfast-api.tekrop.fr/gamemodes",
+ "items": [
+  {
+   "key": "assault",
+   "name": "Assault",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/assault-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/assault.avif"
+  },
+  {
+   "key": "capture-the-flag",
+   "name": "Capture the Flag",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/capture-the-flag-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/capture-the-flag.avif"
+  },
+  {
+   "key": "clash",
+   "name": "Clash",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/clash-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/clash.avif"
+  },
+  {
+   "key": "control",
+   "name": "Control",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/control-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/control.avif"
+  },
+  {
+   "key": "deathmatch",
+   "name": "Deathmatch",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/deathmatch-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/deathmatch.avif"
+  },
+  {
+   "key": "elimination",
+   "name": "Elimination",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/elimination-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/elimination.avif"
+  },
+  {
+   "key": "escort",
+   "name": "Escort",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/escort-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/escort.avif"
+  },
+  {
+   "key": "flashpoint",
+   "name": "Flashpoint",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/flashpoint-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/flashpoint.avif"
+  },
+  {
+   "key": "hybrid",
+   "name": "Hybrid",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/hybrid-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/hybrid.avif"
+  },
+  {
+   "key": "payload-race",
+   "name": "Payload Race",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/payload-race-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/payload-race.avif"
+  },
+  {
+   "key": "practice-range",
+   "name": "Practice Range",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/practice-range-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/practice-range.avif"
+  },
+  {
+   "key": "push",
+   "name": "Push",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/push-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/push.avif"
+  },
+  {
+   "key": "team-deathmatch",
+   "name": "Team Deathmatch",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/team-deathmatch-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/team-deathmatch.avif"
+  },
+  {
+   "key": "workshop",
+   "name": "Workshop",
+   "icon": "https://overfast-api.tekrop.fr/static/gamemodes/workshop-icon.svg",
+   "screenshot": "https://overfast-api.tekrop.fr/static/gamemodes/workshop.avif"
+  }
+ ]
+}
