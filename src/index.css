@@ -35,6 +35,16 @@ body {
   --color-sage: #8fa58a;
   --color-sage-deep: #a8c09f;
 }
+/* Native controls (the map dropdown, checkboxes) follow the theme too. */
+.theme-dark {
+  color-scheme: dark;
+}
+.theme-dark select,
+.theme-dark option,
+.theme-dark optgroup {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
 .theme-dark.thin-scroll {
   scrollbar-color: rgba(233, 230, 222, 0.2) transparent;
 }

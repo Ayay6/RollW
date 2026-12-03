@@ -26,11 +26,18 @@ export default function App() {
   useEffect(() => {
     const el = root.current;
     if (!el) return;
-    const fit = () => resizeWindow(Math.ceil(el.offsetWidth), Math.ceil(el.offsetHeight) + BOTTOM_PAD);
+    const fit = () => resizeWindow(Math.ceil(el.offsetWidth), Math.ceil(el.offsetHeight) + BOTTOM_PAD).catch(() => {});
     void fit().finally(() => requestAnimationFrame(() => setReady(true)));
     const ro = new ResizeObserver(() => void fit());
     ro.observe(el);
-    return () => ro.disconnect();
+    // On a cold start the first resize can land before the window is fully up and
+    // get lost, leaving the widget cut off: fit again a few times once things settle.
+    const retries = [150, 500, 1200, 2500].map((ms) => window.setTimeout(() => void fit(), ms));
+    void document.fonts?.ready.then(() => fit());
+    return () => {
+      ro.disconnect();
+      retries.forEach((t) => window.clearTimeout(t));
+    };
   }, []);
 
   return (
