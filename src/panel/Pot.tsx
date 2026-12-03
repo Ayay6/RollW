@@ -1,4 +1,4 @@
-/** The pot (锅), turned upside down: rim at the bottom, worn like a helmet. Drawn after notes/素材.png. */
+/** The pot (锅), turned upside down: rim at the bottom, worn like a helmet. Drawn after the cooking pot in the design mockup. */
 export function Pot({ width = 46, sparks = false }: { width?: number; sparks?: boolean }) {
   return (
     <svg width={width} viewBox="0 0 72 40" aria-hidden className="overflow-visible">

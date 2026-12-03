@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { displayName } from "../core/names";
 import type { Hero, Role } from "../core/types";
 import type { WidgetApi } from "../store";
-import logoUrl from "../../notes/logo.png";
+import logoUrl from "../assets/logo.png";
 import logoInkUrl from "../assets/logo-ink.png";
 import { Emblem } from "./Emblem";
 import { ChevronGlyph, SoloGlyph, TeamGlyph } from "./Glyphs";
