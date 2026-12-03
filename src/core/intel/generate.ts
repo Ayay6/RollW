@@ -14,7 +14,7 @@ export type DrawMode = "pure" | "win" | "indie";
 export const DRAW_MODES: { mode: DrawMode; label: string; hint: string }[] = [
   { mode: "pure", label: "听天由命", hint: "抽到什么玩什么。" },
   { mode: "win", label: "想赢", hint: "按地图挑一套正经阵容。" },
-  { mode: "indie", label: "独立科研", hint: "五个人各玩各的，但保证有人奶。" },
+  { mode: "indie", label: "独立科研", hint: "各玩各的，但保证有人奶。" },
 ];
 
 export interface GenerateOptions {

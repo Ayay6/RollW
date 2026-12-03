@@ -274,7 +274,7 @@ function findConcern(c: Core, map: MapProfile | null): string | null {
   if (tank && tank.demand >= 3 && dims.resource < 55) return `${nameOf(tank.key)}要的奶比较多，这队奶量偏紧。`;
   if (ctx.aerialCarry.length >= 2 && !ctx.airSupport) return "两个人在天上，地面的奶不太够得着。";
   if (ctx.aerialCarry.length === 1 && !ctx.airSupport) return `${nameOf(ctx.aerialCarry[0].key)}在天上，奶不太够得着，注意血量。`;
-  if (map && map.sight >= 3 && !ctx.hasLong) return "五个人凑不出一把长枪，这图枪线还挺长。";
+  if (map && map.sight >= 3 && !ctx.hasLong) return "全队凑不出一把长枪，这图枪线还挺长。";
   if (map && ctx.objTerm <= -6) return payload ? "所以谁推车？" : "所以谁站点？";
   if (ctx.mobileCarry >= 2 && ctx.supportMobility < 1.5) return "前面冲得快，奶跟得有点累。";
   if (dims.synergy < 45) return "都有思路，就是不太一样。";
@@ -314,7 +314,7 @@ function observe(findings: FindingId[], c: Core, map: MapProfile | null, concern
   const tank = c.ctx.ps.find((p) => p.role === "tank");
   const payload = !!map && ["escort", "hybrid", "push"].includes(map.mode);
   const text: Record<FindingId, [string, string]> = {
-    limited_range_options: ["长枪", "五个人凑不出一把长枪。"],
+    limited_range_options: ["长枪", "全队凑不出一把长枪。"],
     short_range_long_sightlines: ["接近对手", "枪线长，借掩体一起压过去。"],
     objective_assignment_needed: payload ? ["谁推车", "先商量一下谁陪车。"] : ["谁站点", "先商量好谁站点。"],
     mixed_engagement_timing: ["集合", "约好一起进就行。"],

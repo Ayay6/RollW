@@ -5,8 +5,8 @@ import { initialMaps, initialRoster, preloadPortraits, refreshMaps, refreshRoste
 import { generateTeam, type DrawMode } from "./core/intel/generate";
 import { COMPETITIVE_MAPS, mapProfile } from "./core/intel/profiles";
 import { rerollSlot, rollSolo } from "./core/randomizer";
-import { defaultSlots } from "./core/roles";
-import type { Hero, Mode, Role, Slot, SoloPick } from "./core/types";
+import { defaultSixSlots, defaultSlots, SLOT_ROLE_CYCLE } from "./core/roles";
+import type { Hero, Mode, Role, Slot, SlotRole, SoloPick } from "./core/types";
 import { setAlwaysOnTop } from "./platform";
 
 const PREFS_KEY = "uts.widget.v1";
@@ -37,7 +37,10 @@ interface Prefs {
   /** The widget's plate: solid black or solid white (matches the panel). */
   plate: "dark" | "light";
   mode: Mode;
+  /** 五排 slots (1-2-2). */
   slots: Slot[];
+  /** 六排 slots: their own team, each role switchable. */
+  six: Slot[];
   solo: SoloPick;
   alwaysOnTop: boolean;
   /** Optional nicknames per team slot, for 「赛博开庭」. */
@@ -49,7 +52,7 @@ interface Prefs {
 const defaultSolo = (): SoloPick => ({ roles: ["tank", "damage", "support"], heroKey: null, locked: false });
 
 function loadPrefs(): Prefs {
-  const fallback: Prefs = { drawMode: "pure", mapChoice: "none", currentMap: null, emblemStyle: "logo", plate: "dark", mode: "solo", slots: defaultSlots(), solo: defaultSolo(), alwaysOnTop: true, nicknames: ["", "", "", "", ""], showNicknames: false };
+  const fallback: Prefs = { drawMode: "pure", mapChoice: "none", currentMap: null, emblemStyle: "logo", plate: "dark", mode: "solo", slots: defaultSlots(), six: defaultSixSlots(), solo: defaultSolo(), alwaysOnTop: true, nicknames: ["", "", "", "", "", ""], showNicknames: false };
   try {
     const raw = localStorage.getItem(PREFS_KEY);
     if (!raw) return fallback;
@@ -61,12 +64,13 @@ function loadPrefs(): Prefs {
       currentMap: typeof p.currentMap === "string" && mapProfile(p.currentMap) ? p.currentMap : null,
       emblemStyle: p.emblemStyle === "ring" ? "ring" : "logo",
       plate: p.plate === "light" ? "light" : "dark",
-      mode: p.mode === "solo" ? "solo" : "team",
+      mode: p.mode === "team" || p.mode === "six" ? p.mode : "solo",
       slots: Array.isArray(p.slots) && p.slots.length === 5 ? p.slots : fallback.slots,
+      six: Array.isArray(p.six) && p.six.length === 6 && p.six.every((s) => SLOT_ROLE_CYCLE.includes(s?.role)) ? p.six : fallback.six,
       solo: p.solo && Array.isArray(p.solo.roles) ? p.solo : fallback.solo,
       alwaysOnTop: p.alwaysOnTop ?? true,
       showNicknames: p.showNicknames === true,
-      nicknames: Array.isArray(p.nicknames) && p.nicknames.length === 5 ? p.nicknames.map((n) => String(n ?? "").slice(0, 12)) : fallback.nicknames,
+      nicknames: Array.isArray(p.nicknames) ? fallback.nicknames.map((_, i) => String(p.nicknames![i] ?? "").slice(0, 12)) : fallback.nicknames,
     };
   } catch {
     return fallback;
@@ -80,7 +84,7 @@ export function useWidget() {
   const [maps, setMaps] = useState<Synced<MapItem[]>>(initialMaps);
   const [refreshing, setRefreshing] = useState(false);
   /** Bumped per slot whenever that slot should play its shuffle animation. */
-  const [rollIds, setRollIds] = useState<number[]>(() => [0, 0, 0, 0, 0]);
+  const [rollIds, setRollIds] = useState<number[]>(() => [0, 0, 0, 0, 0, 0]);
   const [soloRollId, setSoloRollId] = useState(0);
   const pool = useRef<Hero[]>(roster.heroes);
   pool.current = roster.heroes;
@@ -108,7 +112,10 @@ export function useWidget() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const setSlots = (fn: (s: Slot[]) => Slot[]) => setPrefs((p) => ({ ...p, slots: fn(p.slots) }));
+  // 五排 and 六排 keep separate teams; every team action works on the current one.
+  const teamKey = prefs.mode === "six" ? "six" : "slots";
+  const teamSlots = prefs[teamKey];
+  const setSlots = (fn: (s: Slot[]) => Slot[]) => setPrefs((p) => ({ ...p, [teamKey]: fn(p[teamKey]) }));
   const setSolo = (fn: (s: SoloPick) => SoloPick) => setPrefs((p) => ({ ...p, solo: fn(p.solo) }));
 
   // ---- team ----
@@ -119,7 +126,7 @@ export function useWidget() {
     setSlots((s) => s.map((x, j) => (j === i && x.heroKey ? { ...x, locked: !x.locked } : x)));
 
   const rollTeamNow = (mode: DrawMode = prefs.drawMode): boolean => {
-    const current = prefs.slots;
+    const current = teamSlots;
     if (!current.some((s) => s.active && !s.locked)) return false;
     const choice = prefs.mapChoice;
     const mapKey =
@@ -133,14 +140,26 @@ export function useWidget() {
       map: mapProfile(mapKey),
       avoid: current.map((s) => s.heroKey).filter((k): k is string => !!k),
     });
-    setPrefs((p) => ({ ...p, slots: next, currentMap: mapKey }));
+    setPrefs((p) => ({ ...p, [teamKey]: next, currentMap: mapKey }));
     setRollIds((ids) => ids.map((id, i) => (current[i].active && !current[i].locked ? id + 1 : id)));
     return true;
   };
 
+  /** 六排: switch a slot's role T → DPS → 奶 → 任意. A hero who no longer fits is cleared. */
+  const cycleRole = (i: number) =>
+    setSlots((s) =>
+      s.map((x, j) => {
+        if (j !== i) return x;
+        const role: SlotRole = SLOT_ROLE_CYCLE[(SLOT_ROLE_CYCLE.indexOf(x.role) + 1) % SLOT_ROLE_CYCLE.length];
+        const heroRole = x.heroKey ? pool.current.find((h) => h.key === x.heroKey)?.role : undefined;
+        const fits = role === "flex" || heroRole === role;
+        return fits ? { ...x, role } : { ...x, role, heroKey: null, locked: false };
+      }),
+    );
+
   const reroll = (i: number): boolean => {
-    const next = rerollSlot(prefs.slots, i, pool.current);
-    if (next === prefs.slots) return false;
+    const next = rerollSlot(teamSlots, i, pool.current);
+    if (next === teamSlots) return false;
     setSlots(() => next);
     setRollIds((ids) => ids.map((id, j) => (j === i ? id + 1 : id)));
     return true;
@@ -180,7 +199,7 @@ export function useWidget() {
     setDrawMode: (drawMode: DrawMode) => {
       if (drawMode === prefs.drawMode) return;
       setPrefs((p) => ({ ...p, drawMode }));
-      if (prefs.mode === "team") rollTeamNow(drawMode);
+      if (prefs.mode !== "solo") rollTeamNow(drawMode);
     },
     mapChoice: prefs.mapChoice,
     /** Picking a specific map also re-targets the current team's analysis. */
@@ -195,7 +214,7 @@ export function useWidget() {
     setEmblemStyle: (emblemStyle: EmblemStyle) => setPrefs((p) => ({ ...p, emblemStyle })),
     mode: prefs.mode,
     setMode: (mode: Mode) => setPrefs((p) => ({ ...p, mode })),
-    slots: prefs.slots,
+    slots: teamSlots,
     solo: prefs.solo,
     alwaysOnTop: prefs.alwaysOnTop,
     setAlwaysOnTopPref: (on: boolean) => setPrefs((p) => ({ ...p, alwaysOnTop: on })),
@@ -212,6 +231,7 @@ export function useWidget() {
     soloRollId,
     toggleSlot,
     toggleLock,
+    cycleRole,
     reroll,
     toggleSoloRole,
     toggleSoloLock,

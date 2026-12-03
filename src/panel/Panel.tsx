@@ -12,7 +12,7 @@ const OFFICIAL_HEROES_URL = "https://overwatch.blizzard.com/en-us/heroes/";
 const MODES: { label: string; mode: Mode | null }[] = [
   { label: "Solo", mode: "solo" },
   { label: "五排", mode: "team" },
-  { label: "六排", mode: null },
+  { label: "六排", mode: "six" },
 ];
 
 const SOURCE_ZH = { live: "实时数据", cache: "缓存数据", snapshot: "内置快照" } as const;

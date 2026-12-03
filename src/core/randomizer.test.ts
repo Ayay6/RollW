@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { rerollSlot, rollSolo, rollTeam } from "./randomizer";
+import { heroesForSlot, rerollSlot, rollSolo, rollTeam } from "./randomizer";
 import heroesSnapshot from "../data/heroes.json";
 import { seededRng } from "./random";
-import { defaultSlots, LAYOUT_6V6, slotsFor } from "./roles";
+import { defaultSixSlots, defaultSlots, LAYOUT_6V6, slotsFor } from "./roles";
 import type { Hero, Slot } from "./types";
 
 const pool: Hero[] = [
@@ -118,5 +118,31 @@ describe("offline randomization from the bundled snapshot", () => {
     for (let i = 0; i < 200; i++) rollTeam(defaultSlots(), offlinePool, rng).forEach((s) => s.heroKey && seen.add(s.heroKey));
     // 200 draws x 5 slots over ~54 heroes: essentially everyone should appear.
     expect(seen.size).toBeGreaterThan(offlinePool.length * 0.9);
+  });
+});
+
+const POOL = heroesSnapshot.items as Hero[];
+
+describe("六排: six slots, flex (任意) slots", () => {
+  it("defaults to 2-2-2 and never repeats a hero", () => {
+    const six = defaultSixSlots();
+    expect(six.map((s) => s.role)).toEqual(["tank", "tank", "damage", "damage", "support", "support"]);
+    const rng = seededRng(5);
+    for (let i = 0; i < 50; i++) {
+      const out = rollTeam(six, POOL, rng);
+      const keys = out.map((s) => s.heroKey);
+      expect(keys.every(Boolean)).toBe(true);
+      expect(new Set(keys).size).toBe(6);
+      out.forEach((s) => expect(POOL.find((h) => h.key === s.heroKey)!.role).toBe(s.role));
+    }
+  });
+
+  it("a flex slot can land on any role", () => {
+    const flex: Slot[] = Array.from({ length: 6 }, () => ({ role: "flex" as const, active: true, heroKey: null, locked: false }));
+    const rng = seededRng(9);
+    const roles = new Set<string>();
+    for (let i = 0; i < 40; i++) for (const s of rollTeam(flex, POOL, rng)) roles.add(POOL.find((h) => h.key === s.heroKey)!.role);
+    expect(roles).toEqual(new Set(["tank", "damage", "support"]));
+    expect(heroesForSlot(POOL, "flex")).toHaveLength(POOL.length);
   });
 });

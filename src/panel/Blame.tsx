@@ -5,7 +5,7 @@ import type { Line } from "../core/dialogue/selector";
 import { analyzeComp } from "../core/intel/analyze";
 import { blame, nextAfterAppeal, RECIPIENT_TYPE, type MatchResult, type Nominee } from "../core/intel/blame";
 import { localName } from "../core/names";
-import { ROLE_META } from "../core/roles";
+import { SLOT_META } from "../core/roles";
 import { pickLine, recordMatch } from "../dialogue";
 import type { WidgetApi } from "../store";
 import { RoleIcon } from "../widget/RoleIcon";
@@ -110,7 +110,7 @@ export function Blame({ api, keys }: { api: WidgetApi; keys: string[] }) {
       </div>
 
       {/* the five defendants, in a row; whoever is nominated wears the pot */}
-      <ul className="mt-2 grid grid-cols-5 gap-1.5 pt-6">
+      <ul className="mt-2 grid gap-1.5 pt-6" style={{ gridTemplateColumns: `repeat(${api.slots.length}, minmax(0, 1fr))` }}>
         {api.slots.map((s, i) => {
           const src = portrait(s.heroKey);
           const potted = potSlot === i;
@@ -138,7 +138,7 @@ export function Blame({ api, keys }: { api: WidgetApi; keys: string[] }) {
                 {src && <img src={src} alt="" draggable={false} className="h-full w-full object-cover" />}
               </div>
               <div className="mt-1 flex justify-center" title={s.heroKey ? localName(s.heroKey) ?? s.heroKey : undefined}>
-                <RoleIcon role={s.role} size={10} color={ROLE_META[s.role].color} />
+                <RoleIcon role={s.role} size={10} color={SLOT_META[s.role].color} />
               </div>
               {api.showNicknames && (
                 <input
