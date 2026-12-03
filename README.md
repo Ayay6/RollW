@@ -12,7 +12,7 @@ click the emblem, get your heroes.
 
 ## Download
 
-**[Latest release →](https://github.com/Ayay6/ow_hero_picker/releases/latest)**
+**[Latest release →](https://github.com/Ayay6/RollW/releases/latest)**
 Windows 10 / 11, 64-bit. Run `RollW_x.y.z_x64-setup.exe`; it installs `RollW.exe` and puts a shortcut on the desktop.
 
 The installer isn't code-signed yet, so Windows may say *"Windows protected your PC"*.
