@@ -1,0 +1,278 @@
+{
+ "schema": 1,
+ "note": "Whole-map averages on a 0-3 scale. Stages differ; this is a general read. Maps missing here use their game mode's defaults at runtime and are flagged.",
+ "modeDefaults": {
+  "control": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "objectiveNeed": 3
+  },
+  "escort": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "objectiveNeed": 2
+  },
+  "hybrid": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "objectiveNeed": 2
+  },
+  "push": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "objectiveNeed": 2
+  },
+  "flashpoint": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "objectiveNeed": 3
+  },
+  "clash": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "objectiveNeed": 2
+  }
+ },
+ "items": {
+  "kings-row": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 3,
+   "flank": 2,
+   "review": "draft",
+   "zh": "国王大道"
+  },
+  "route-66": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "66号公路"
+  },
+  "dorado": {
+   "sight": 2,
+   "highGround": 3,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "多拉多"
+  },
+  "watchpoint-gibraltar": {
+   "sight": 3,
+   "highGround": 3,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "监测站：直布罗陀"
+  },
+  "havana": {
+   "sight": 3,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "哈瓦那"
+  },
+  "junkertown": {
+   "sight": 3,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 1,
+   "review": "draft",
+   "zh": "渣客镇"
+  },
+  "rialto": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "里阿尔托"
+  },
+  "circuit-royal": {
+   "sight": 3,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 1,
+   "review": "draft",
+   "zh": "皇家赛道"
+  },
+  "shambali-monastery": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "香巴里寺院"
+  },
+  "blizzard-world": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "暴雪世界"
+  },
+  "eichenwalde": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 3,
+   "flank": 2,
+   "review": "draft",
+   "zh": "艾兴瓦尔德"
+  },
+  "hollywood": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "好莱坞"
+  },
+  "midtown": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "中城"
+  },
+  "numbani": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "努巴尼"
+  },
+  "paraiso": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "帕拉伊苏"
+  },
+  "ilios": {
+   "sight": 2,
+   "highGround": 3,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "伊利奥斯"
+  },
+  "lijiang-tower": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "漓江塔"
+  },
+  "nepal": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "尼泊尔"
+  },
+  "oasis": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "绿洲城"
+  },
+  "busan": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "釜山"
+  },
+  "antarctic-peninsula": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "南极半岛"
+  },
+  "samoa": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft",
+   "zh": "萨摩亚"
+  },
+  "colosseo": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft"
+  },
+  "esperanca": {
+   "sight": 1,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "埃斯佩兰萨"
+  },
+  "new-queen-street": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft",
+   "zh": "新皇后街"
+  },
+  "runasapi": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 2,
+   "flank": 2,
+   "review": "draft"
+  },
+  "new-junk-city": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft"
+  },
+  "suravasa": {
+   "sight": 2,
+   "highGround": 2,
+   "choke": 1,
+   "flank": 2,
+   "review": "draft"
+  }
+ },
+ "zhNames": {
+  "aatlis": "阿特利斯",
+  "runasapi": "鲁纳塞彼",
+  "wuxing-university": "五行大学",
+  "hanaoka": "花丘",
+  "colosseo": "斗兽场"
+ },
+ "zhNamesNote": "Chinese names for maps without a written profile. Add more here when the official name is confirmed."
+}

@@ -1,0 +1,754 @@
+{
+ "schema": 1,
+ "note": "Institute judgement on a 0-3 scale, not statistics. 'draft' = written by hand, unreviewed. Heroes missing here are inferred from their official subrole at runtime and flagged.",
+ "items": {
+  "dva": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "doomfist": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 2,
+   "objective": 1,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "hazard": {
+   "range": 1,
+   "mobility": 2,
+   "styles": [
+    "brawl",
+    "dive"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 2,
+   "highGround": 2,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "junker-queen": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 2,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "mauga": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 3,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 3,
+   "highGround": 0,
+   "objective": 3,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "orisa": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "brawl",
+    "poke"
+   ],
+   "frontline": 3,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 3,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "ramattra": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 3,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 2,
+   "highGround": 0,
+   "objective": 3,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "reinhardt": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 3,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 2,
+   "highGround": 0,
+   "objective": 3,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "roadhog": {
+   "range": 1,
+   "mobility": 0,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 1,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 1,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "sigma": {
+   "range": 2,
+   "mobility": 0,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "winston": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 2,
+   "highGround": 3,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "wrecking-ball": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 1,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 2,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "zarya": {
+   "range": 1,
+   "mobility": 0,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 2,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 2,
+   "highGround": 0,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "ashe": {
+   "range": 3,
+   "mobility": 1,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 2,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "bastion": {
+   "range": 2,
+   "mobility": 0,
+   "styles": [
+    "brawl",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 2,
+   "highGround": 0,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "cassidy": {
+   "range": 2,
+   "mobility": 0,
+   "styles": [
+    "poke",
+    "brawl"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "echo": {
+   "range": 2,
+   "mobility": 3,
+   "styles": [
+    "dive",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 2,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 2,
+   "aerial": true,
+   "review": "draft"
+  },
+  "freja": {
+   "range": 3,
+   "mobility": 3,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 2,
+   "aerial": true,
+   "review": "draft"
+  },
+  "genji": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 1,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "hanzo": {
+   "range": 3,
+   "mobility": 2,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "junkrat": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 1,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "mei": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 1,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "pharah": {
+   "range": 3,
+   "mobility": 3,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 2,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 2,
+   "aerial": true,
+   "review": "draft"
+  },
+  "reaper": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl",
+    "dive"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "sojourn": {
+   "range": 3,
+   "mobility": 2,
+   "styles": [
+    "poke",
+    "dive"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 2,
+   "objective": 0,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "soldier-76": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 1,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "symmetra": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "torbjorn": {
+   "range": 2,
+   "mobility": 0,
+   "styles": [
+    "brawl",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "tracer": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "dive"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 0,
+   "highGround": 1,
+   "objective": 1,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "venture": {
+   "range": 1,
+   "mobility": 2,
+   "styles": [
+    "dive",
+    "brawl"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "widowmaker": {
+   "range": 3,
+   "mobility": 2,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 0,
+   "healBurst": 0,
+   "utility": 0,
+   "demand": 2,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "ana": {
+   "range": 3,
+   "mobility": 0,
+   "styles": [
+    "poke",
+    "brawl"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 2,
+   "utility": 3,
+   "demand": 2,
+   "highGround": 0,
+   "objective": 1,
+   "difficulty": 3,
+   "aerial": false,
+   "review": "draft"
+  },
+  "baptiste": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "brawl",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 2,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 2,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "brigitte": {
+   "range": 1,
+   "mobility": 1,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 1,
+   "healSustain": 2,
+   "healBurst": 1,
+   "utility": 3,
+   "demand": 1,
+   "highGround": 0,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "illari": {
+   "range": 3,
+   "mobility": 1,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 1,
+   "utility": 1,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 0,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "juno": {
+   "range": 2,
+   "mobility": 3,
+   "styles": [
+    "dive",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 1,
+   "healBurst": 2,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": true,
+   "review": "draft"
+  },
+  "kiriko": {
+   "range": 2,
+   "mobility": 2,
+   "styles": [
+    "dive",
+    "brawl",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 1,
+   "healBurst": 2,
+   "utility": 3,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "lifeweaver": {
+   "range": 2,
+   "mobility": 1,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 2,
+   "utility": 3,
+   "demand": 1,
+   "highGround": 2,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "lucio": {
+   "range": 1,
+   "mobility": 3,
+   "styles": [
+    "brawl",
+    "dive"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 1,
+   "utility": 2,
+   "demand": 0,
+   "highGround": 2,
+   "objective": 2,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "mercy": {
+   "range": 2,
+   "mobility": 3,
+   "styles": [
+    "dive",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 3,
+   "healBurst": 0,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 3,
+   "objective": 0,
+   "difficulty": 1,
+   "aerial": true,
+   "review": "draft"
+  },
+  "moira": {
+   "range": 1,
+   "mobility": 2,
+   "styles": [
+    "brawl"
+   ],
+   "frontline": 0,
+   "healSustain": 3,
+   "healBurst": 1,
+   "utility": 0,
+   "demand": 0,
+   "highGround": 1,
+   "objective": 2,
+   "difficulty": 1,
+   "aerial": false,
+   "review": "draft"
+  },
+  "zenyatta": {
+   "range": 3,
+   "mobility": 0,
+   "styles": [
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 1,
+   "healBurst": 1,
+   "utility": 2,
+   "demand": 3,
+   "highGround": 0,
+   "objective": 0,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  },
+  "wuyang": {
+   "range": 2,
+   "mobility": 2,
+   "styles": [
+    "brawl",
+    "poke"
+   ],
+   "frontline": 0,
+   "healSustain": 2,
+   "healBurst": 1,
+   "utility": 2,
+   "demand": 1,
+   "highGround": 1,
+   "objective": 1,
+   "difficulty": 2,
+   "aerial": false,
+   "review": "draft"
+  }
+ }
+}

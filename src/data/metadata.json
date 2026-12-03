@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "lastRunAt": "2026-12-03T01:57:29.940Z",
+ "api": {
+  "base": "https://overfast-api.tekrop.fr",
+  "docs": "https://overfast-api.tekrop.fr/docs"
+ },
+ "resources": {
+  "heroes": {
+   "ok": true,
+   "count": 54,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  },
+  "hero_details": {
+   "ok": true,
+   "count": 54,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  },
+  "maps": {
+   "ok": true,
+   "count": 59,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  },
+  "gamemodes": {
+   "ok": true,
+   "count": 14,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  },
+  "roles": {
+   "ok": true,
+   "count": 3,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  },
+  "stats": {
+   "ok": true,
+   "count": 3,
+   "syncedAt": "2026-12-03T01:57:29.940Z"
+  }
+ }
+}

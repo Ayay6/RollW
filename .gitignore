@@ -1,0 +1,11 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+*.local
+src/data/previous
+*.tsbuildinfo
+
+# Working notes: kept locally, only the writing guide is shared
+notes/*
+!notes/VOICE_AND_COPYWRITING.md
