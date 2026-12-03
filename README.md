@@ -1,13 +1,13 @@
 # RollW
 
-A tiny Overwatch hero randomizer that floats on your desktop. Solo or five-stack:
+A tiny Overwatch hero randomizer that floats on your desktop. Solo, five-stack or six-stack:
 click the emblem, get your heroes.
 
 > **中文版 · Chinese edition.** The app's interface and all of its lines are in Simplified Chinese.
 
 ![RollW rolling a five-stack](docs/rollw-roll.gif)
 
-**中文简介**：守望先锋随机选英雄的桌面小挂件。Solo 或五排，点一下 OW 标志就抽；
+**中文简介**：守望先锋随机选英雄的桌面小挂件。Solo、五排或六排，点一下 OW 标志就抽；
 展开面板还能问「这能玩？」，输了可以「赛博开庭」，看看锅扣谁头上。
 
 ## Download
@@ -26,15 +26,16 @@ Click **More info → Run anyway**. It only asks the first time.
 | Click a slot | Turn that role on/off |
 | Right-click a portrait | Reroll just that hero |
 | Double-click a portrait | Lock / unlock that hero |
+| Click the role icon under a slot (六排) | Change its role: T → DPS → 奶 → 任意 (any hero) |
 | Drag any empty spot | Move the widget |
-| Button left of the emblem | Switch Solo ⇄ five-stack |
+| Button left of the emblem | Switch Solo → 五排 (5v5) → 六排 (6v6) |
 | Chevron right of the emblem | Open the panel |
 
-No hero is picked twice in one team. Your setup, locks and the last team are kept between launches.
+No hero is picked twice in one team. 六排 starts 2-2-2 and keeps its own team, separate from 五排. Your setup, locks and the last team are kept between launches.
 
 ### The panel
 
-- **抽法 (draw mode)**: 听天由命 (pure random), 按地图 (a sensible comp for the map), 独立科研 (five people doing their own thing, but someone heals). Picking a different mode rolls right away.
+- **抽法 (draw mode)**: 听天由命 (pure random), 想赢 (a sensible comp for the map), 独立科研 (everyone doing their own thing, but someone heals). Picking a different mode rolls right away.
 - **地图 (map)**: none, a fixed map, or a random map each roll. Names in Chinese and English.
 - **这能玩？**: a one-line verdict on the comp, plus four bars: 地图尊重程度, 团队意见统一度, 战略执行难度, 推车意愿.
   They are estimated from hero and map mechanics, **not** win rates.
