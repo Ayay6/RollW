@@ -1,30 +1,55 @@
 # RollW
 
-A tiny Overwatch hero randomizer that floats on your desktop.
-**Phase 1:** the compact desktop widget.
+A tiny Overwatch hero randomizer that floats on your desktop. Solo or five-stack:
+click the emblem, get your heroes.
+
+> **中文版 · Chinese edition.** The app's interface and all of its lines are in Simplified Chinese.
+
+![RollW rolling a five-stack](docs/rollw-roll.gif)
+
+**中文简介**：守望先锋随机选英雄的桌面小挂件。Solo 或五排，点一下 OW 标志就抽；
+展开面板还能问「这能玩？」，输了可以「赛博开庭」，看看锅扣谁头上。
+
+## Download
+
+**[Latest release →](https://github.com/Ayay6/ow_hero_picker/releases/latest)**
+Windows 10 / 11, 64-bit. Run `RollW_x.y.z_x64-setup.exe`; it installs `RollW.exe` and puts a shortcut on the desktop.
+
+The installer isn't code-signed yet, so Windows may say *"Windows protected your PC"*.
+Click **More info → Run anyway**. It only asks the first time.
 
 ## Use
 
 | Action | Does |
 | --- | --- |
-| Click a slot | Toggle that role on/off |
 | Click the emblem | Roll heroes for every active, unlocked slot |
-| Drag the emblem | Move the widget |
+| Click a slot | Turn that role on/off |
 | Right-click a portrait | Reroll just that hero |
 | Double-click a portrait | Lock / unlock that hero |
-| Chevron beside the emblem | Expand the panel (pin on top, data source, quit) |
+| Drag any empty spot | Move the widget |
+| Button left of the emblem | Switch Solo ⇄ five-stack |
+| Chevron right of the emblem | Open the panel |
 
-No hero is ever picked twice in one team. Slot choices, locks and the last team
-are saved in `localStorage`. The window position is saved by `tauri-plugin-window-state`.
+No hero is picked twice in one team. Your setup, locks and the last team are kept between launches.
+
+### The panel
+
+- **抽法 (draw mode)**: 听天由命 (pure random), 按地图 (a sensible comp for the map), 独立科研 (five people doing their own thing, but someone heals). Picking a different mode rolls right away.
+- **地图 (map)**: none, a fixed map, or a random map each roll. Names in Chinese and English.
+- **这能玩？**: a one-line verdict on the comp, plus four bars: 地图尊重程度, 团队意见统一度, 战略执行难度, 推车意愿.
+  They are estimated from hero and map mechanics, **not** win rates.
+- **赛博开庭**: lost? Someone gets a pot on their head, for a reason that fits their role (or none at all).
+  「凭什么是我？」 appeals; the map, the cart or the randomizer can take the blame instead.
+- **深色**: dark or light, for both the widget and the panel. **置顶**: keep the widget on top.
 
 ## Run
 
 ```bash
 npm install
 npm run dev        # browser preview at http://localhost:1420 (fake desktop backdrop)
-npm test           # randomizer tests
+npm test           # randomizer, analysis and dialogue tests
 npm run tauri dev  # the real transparent, frameless, always-on-top window
-npm run tauri build
+npm run tauri build  # installer in src-tauri/target/release/bundle/nsis/
 ```
 
 `tauri dev` / `tauri build` need **Rust** (https://rustup.rs) and, on Windows,
@@ -73,12 +98,17 @@ src/core/          shared, framework-free engine (reused by the future website)
   data/schema.ts     validators for every external resource
   data/http.ts       fetch with timeout, retry, exponential backoff
   data/sync.ts       live → last-known-good cache → bundled snapshot
-  names.ts, roles.ts, phrases.ts
-src/data/          version-controlled snapshots written by `npm run sync:data`
+  names.ts, roles.ts
+  intel/             comp analysis (这能玩？), draw modes, blame (赛博开庭), map profiles
+  dialogue/          copy-pack line selector (conditions, priority, cooldown)
+src/data/          version-controlled snapshots written by `npm run sync:data`,
+                   plus the copy pack dialogue.zh-CN.json
 scripts/sync-data.ts
 src/widget/        compact widget        src/panel/  expanded panel
 src/platform.ts    Tauri window calls; no-ops in a browser
-src-tauri/         Tauri v2 shell
+src-tauri/         Tauri v2 shell (windows/installer-hooks.nsh adds the desktop shortcut)
+notes/VOICE_AND_COPYWRITING.md   how the copy should sound, for anyone adding lines
+docs/              README images
 ```
 
 ## Game data
@@ -110,5 +140,5 @@ Rules the code enforces:
 
 Images (portraits, map screenshots, icons) are loaded from Blizzard's CDN by URL and are not redistributed here.
 
-Overwatch and its hero art are trademarks/copyright of Blizzard Entertainment;
-this is an unofficial fan tool. The emblem is an original mark, not the Overwatch logo.
+Overwatch, the Overwatch logo and its hero art are trademarks/copyright of Blizzard Entertainment.
+RollW is an unofficial fan tool and is not affiliated with or endorsed by Blizzard.
