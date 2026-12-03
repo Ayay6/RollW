@@ -92,9 +92,7 @@ export function HeroSlot({ index, slot, hero, rolePool, rollId, onToggle, onRero
             />
           ) : shown ? (
             <span className="text-[13px] font-semibold text-white/85">{shown.name.slice(0, 2)}</span>
-          ) : (
-            <RoleIcon role={slot.role} color={color} size={22} />
-          )}
+          ) : null /* not drawn yet: a blank tile; the role icon below says which role */}
 
           {slot.locked && (
             <span className="absolute right-[3px] top-[3px] grid size-[13px] place-items-center rounded-full bg-black/70 text-white/90">

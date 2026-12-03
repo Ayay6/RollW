@@ -64,13 +64,7 @@ export function SoloView({ solo, hero, heroes, rollId, onToggleRole, onReroll, o
             />
           ) : shown ? (
             <span className="text-[15px] font-semibold text-white/85">{shown.name.slice(0, 2)}</span>
-          ) : (
-            <span className="flex gap-0.5 opacity-60">
-              {solo.roles.map((r) => (
-                <RoleIcon key={r} role={r} color={ROLE_META[r].color} size={solo.roles.length > 1 ? 15 : 22} />
-              ))}
-            </span>
-          )}
+          ) : null /* not drawn yet: a blank tile; the role toggles below say which roles */}
           {solo.locked && (
             <span className="absolute right-[4px] top-[4px] grid size-[14px] place-items-center rounded-full bg-black/70 text-white/90">
               <LockGlyph />
