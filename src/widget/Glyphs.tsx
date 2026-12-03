@@ -22,6 +22,15 @@ export function RoleGlyph({ role, size = 20, color }: { role: Role; size?: numbe
   );
 }
 
+/** 任意 (flex): a six-armed star, any role. */
+export function FlexGlyph({ size = 20, color }: { size?: number; color: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={2.6} strokeLinecap="round">
+      <path d="M12 4v16M5.1 8l13.8 8M5.1 16l13.8-8" />
+    </svg>
+  );
+}
+
 export function LockGlyph({ size = 8 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 10 10" fill="currentColor">

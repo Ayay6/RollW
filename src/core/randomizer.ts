@@ -1,4 +1,4 @@
-import type { Hero, Rng, Role, Slot } from "./types";
+import type { Hero, Rng, Role, Slot, SlotRole } from "./types";
 
 /**
  * Pure team randomizer, shared by the desktop widget and (later) the website.
@@ -14,6 +14,11 @@ export function heroesByRole(pool: Hero[], role: Role): Hero[] {
   return pool.filter((h) => h.role === role);
 }
 
+/** Heroes a slot can hold: its role's heroes, or everyone for a flex (任意) slot. */
+export function heroesForSlot(pool: Hero[], role: SlotRole): Hero[] {
+  return role === "flex" ? pool : heroesByRole(pool, role);
+}
+
 /**
  * Roll every active, unlocked slot. Locked slots are kept as they are.
  * Inactive, unlocked slots are cleared. No hero appears twice in the result.
@@ -26,7 +31,7 @@ export function rollTeam(slots: Slot[], pool: Hero[], rng: Rng = Math.random): S
     if (s.locked) return s;
     if (!s.active) return { ...s, heroKey: null };
     const choice = pick(
-      heroesByRole(pool, s.role).filter((h) => !taken.has(h.key)),
+      heroesForSlot(pool, s.role).filter((h) => !taken.has(h.key)),
       rng,
     );
     if (choice) taken.add(choice.key);
@@ -43,7 +48,7 @@ export function rerollSlot(slots: Slot[], index: number, pool: Hero[], rng: Rng 
   if (!target || target.locked) return slots;
 
   const taken = new Set(slots.map((s) => s.heroKey).filter((k): k is string => k !== null));
-  const candidates = heroesByRole(pool, target.role).filter((h) => !taken.has(h.key));
+  const candidates = heroesForSlot(pool, target.role).filter((h) => !taken.has(h.key));
   const choice = pick(candidates, rng);
   if (!choice) return slots;
 

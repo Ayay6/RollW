@@ -1,6 +1,6 @@
 import { motion, useAnimate } from "motion/react";
 import { useRef } from "react";
-import { ROLE_META } from "../core/roles";
+import { SLOT_META } from "../core/roles";
 import type { Hero, Slot } from "../core/types";
 import { LockGlyph } from "./Glyphs";
 import { RoleIcon } from "./RoleIcon";
@@ -20,10 +20,14 @@ interface Props {
   onHover: (hovering: boolean) => void;
   /** The plate is white: dim icons go dark instead of light. */
   light?: boolean;
+  /** 六排: clicking the role icon switches this slot's role. */
+  onCycleRole?: () => void;
+  /** 六排 fits six tiles in the same width: slightly smaller tiles. */
+  compact?: boolean;
 }
 
-export function HeroSlot({ index, slot, hero, rolePool, rollId, onToggle, onReroll, onToggleLock, onHover, light = false }: Props) {
-  const color = ROLE_META[slot.role].color;
+export function HeroSlot({ index, slot, hero, rolePool, rollId, onToggle, onReroll, onToggleLock, onHover, light = false, onCycleRole, compact = false }: Props) {
+  const color = SLOT_META[slot.role].color;
   const shuffleHero = useShuffle(rollId, rolePool, 360 + index * 45);
   const [scope, animate] = useAnimate();
   const clickTimer = useRef<number | null>(null);
@@ -45,8 +49,8 @@ export function HeroSlot({ index, slot, hero, rolePool, rollId, onToggle, onRero
         <motion.button
           type="button"
           aria-pressed={slot.active}
-          aria-label={hero ? hero.name : ROLE_META[slot.role].zh}
-          className="relative grid size-[46px] place-items-center overflow-hidden rounded-[12px] outline-none"
+          aria-label={hero ? hero.name : SLOT_META[slot.role].zh}
+          className={`relative grid place-items-center overflow-hidden rounded-[12px] outline-none ${compact ? "size-[42px]" : "size-[46px]"}`}
           style={{
             background: "rgba(18,20,26,0.72)",
             boxShadow: slot.locked
@@ -103,12 +107,27 @@ export function HeroSlot({ index, slot, hero, rolePool, rollId, onToggle, onRero
       </div>
 
       {/* role icon under the slot, same as the solo toggles: dim when off, role colour + glow when on */}
+      {/* in 六排 it's a button: T → DPS → 奶 → 任意 */}
       <motion.div
-        className="pointer-events-none mt-1 flex justify-center"
+        className={`mt-1 flex justify-center ${onCycleRole ? "" : "pointer-events-none"}`}
         animate={{ filter: slot.active ? `drop-shadow(0 0 4px ${color}aa)` : `drop-shadow(0 0 0px ${color}00)` }}
         transition={{ duration: 0.16 }}
       >
-        <RoleIcon role={slot.role} size={13} color={slot.active ? color : light ? "rgba(60,65,75,0.4)" : "rgba(190,195,205,0.6)"} />
+        {onCycleRole ? (
+          <motion.button
+            type="button"
+            title={`${SLOT_META[slot.role].zh}（点一下换职责）`}
+            aria-label={`职责：${SLOT_META[slot.role].zh}，点一下切换`}
+            onClick={onCycleRole}
+            className="grid place-items-center rounded-full px-1 outline-none"
+            whileHover={{ scale: 1.25 }}
+            whileTap={{ scale: 0.85 }}
+          >
+            <RoleIcon role={slot.role} size={13} color={slot.active ? color : light ? "rgba(60,65,75,0.4)" : "rgba(190,195,205,0.6)"} />
+          </motion.button>
+        ) : (
+          <RoleIcon role={slot.role} size={13} color={slot.active ? color : light ? "rgba(60,65,75,0.4)" : "rgba(190,195,205,0.6)"} />
+        )}
       </motion.div>
     </motion.div>
   );

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import roles from "../data/roles.json";
-import type { Role } from "../core/types";
-import { RoleGlyph } from "./Glyphs";
+import type { SlotRole } from "../core/types";
+import { FlexGlyph, RoleGlyph } from "./Glyphs";
 
 /** Official role icons (Blizzard CDN, via OverFast /roles). Loaded by URL, not bundled. */
 const ICONS = new Map<string, string>(
@@ -29,8 +29,8 @@ function iconLoads(url: string): Promise<boolean> {
  * over a coloured box (the CDN sends CORS headers, which masks require).
  * Falls back to our own drawn glyph if the icon can't load (offline).
  */
-export function RoleIcon({ role, size = 20, color }: { role: Role; size?: number; color: string }) {
-  const url = ICONS.get(role);
+export function RoleIcon({ role, size = 20, color }: { role: SlotRole; size?: number; color: string }) {
+  const url = role === "flex" ? undefined : ICONS.get(role);
   const [ok, setOk] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -42,6 +42,7 @@ export function RoleIcon({ role, size = 20, color }: { role: Role; size?: number
     };
   }, [url]);
 
+  if (role === "flex") return <FlexGlyph size={size} color={color} />;
   if (!url || ok === false) return <RoleGlyph role={role} size={size} color={color} />;
 
   return (

@@ -52,7 +52,7 @@ export type MetricKey = "mapRespect" | "unity" | "execution" | "objective";
  */
 export const METRICS: Record<MetricKey, [string, string, string, string]> = {
   mapRespect: ["地图尊重程度", "这图怎么打，这套有自己的想法。", "地图的意思，听进去了一半。", "这图像是专门给这套做的。"],
-  unity: ["团队意见统一度", "五个人五个想法。", "大方向一致，细节各有想法。", "五个人想的是同一件事。"],
+  unity: ["团队意见统一度", "一人一个想法。", "大方向一致，细节各有想法。", "大家想的是同一件事。"],
   execution: ["战略执行难度", "照着打就行。", "要一点默契，语音开着。", "理论上能打。"],
   objective: ["推车意愿", "车边常年没人。", "有人推，但不多。", "车边永远有人。"],
 };

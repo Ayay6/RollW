@@ -95,7 +95,7 @@ export function Report({ api }: { api: WidgetApi }) {
 
       {!complete ? (
         <p className="font-serif-zh mt-3 text-[12.5px] text-sage-deep">
-          {section === "canplay" ? "抽满五个人，再来问能不能玩。" : "先抽满五个人。还没开打，不好怪谁。"}
+          {section === "canplay" ? "先把人抽满，再来问能不能玩。" : "先把人抽满。还没开打，不好怪谁。"}
         </p>
       ) : section === "canplay" ? (
         <CanPlay api={api} keys={keys} />

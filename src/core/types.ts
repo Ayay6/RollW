@@ -8,8 +8,11 @@ export interface Hero {
   portrait?: string;
 }
 
+/** A team slot's role. "flex" (任意) can be any hero. */
+export type SlotRole = Role | "flex";
+
 export interface Slot {
-  role: Role;
+  role: SlotRole;
   active: boolean;
   heroKey: string | null;
   locked: boolean;
@@ -22,6 +25,7 @@ export interface SoloPick {
   locked: boolean;
 }
 
-export type Mode = "solo" | "team";
+/** solo: just me · team: 五排 (1-2-2) · six: 六排 (6 slots, each role switchable). */
+export type Mode = "solo" | "team" | "six";
 
 export type Rng = () => number;
