@@ -12,8 +12,9 @@ click the emblem, get your heroes.
 
 ## Download
 
-**[Latest release →](https://github.com/Ayay6/RollW/releases/latest)**
-Windows 10 / 11, 64-bit. Run `RollW_x.y.z_x64-setup.exe`; it installs `RollW.exe` and puts a shortcut on the desktop.
+**[⬇ Download RollW (Windows installer)](https://github.com/Ayay6/RollW/releases/latest/download/RollW-setup.exe)** · [all releases](https://github.com/Ayay6/RollW/releases)
+
+Windows 10 / 11, 64-bit. Run `RollW-setup.exe`; it installs `RollW.exe` and puts a shortcut on the desktop.
 
 The installer isn't code-signed yet, so Windows may say *"Windows protected your PC"*.
 Click **More info → Run anyway**. It only asks the first time.
@@ -28,8 +29,11 @@ Click **More info → Run anyway**. It only asks the first time.
 | Double-click a portrait | Lock / unlock that hero |
 | Click the role icon under a slot (六排) | Change its role: T → DPS → 奶 → 任意 (any hero) |
 | Drag any empty spot | Move the widget |
-| Button left of the emblem | Switch Solo → 五排 (5v5) → 六排 (6v6) |
+| Team button left of the emblem (Solo) | Switch to a team: 五排 or 六排, whichever you used last |
+| Person button left of the emblem (team) | Back to Solo |
+| 5v5 / 6v6 toggle (team) | Switch between 五排 (5v5) and 六排 (6v6) |
 | Chevron right of the emblem | Open the panel |
+| ? in the top-left corner (hover) | Show every mouse action for the current mode |
 
 No hero is picked twice in one team. 六排 starts 2-2-2 and keeps its own team, separate from 五排. Your setup, locks and the last team are kept between launches.
 

@@ -37,6 +37,8 @@ interface Prefs {
   /** The widget's plate: solid black or solid white (matches the panel). */
   plate: "dark" | "light";
   mode: Mode;
+  /** The team size the team button goes back to: 5v5 ("team") or 6v6 ("six"). */
+  lastTeam: "team" | "six";
   /** 五排 slots (1-2-2). */
   slots: Slot[];
   /** 六排 slots: their own team, each role switchable. */
@@ -52,7 +54,7 @@ interface Prefs {
 const defaultSolo = (): SoloPick => ({ roles: ["tank", "damage", "support"], heroKey: null, locked: false });
 
 function loadPrefs(): Prefs {
-  const fallback: Prefs = { drawMode: "pure", mapChoice: "none", currentMap: null, emblemStyle: "logo", plate: "dark", mode: "solo", slots: defaultSlots(), six: defaultSixSlots(), solo: defaultSolo(), alwaysOnTop: true, nicknames: ["", "", "", "", "", ""], showNicknames: false };
+  const fallback: Prefs = { drawMode: "pure", mapChoice: "none", currentMap: null, emblemStyle: "logo", plate: "dark", mode: "solo", lastTeam: "team", slots: defaultSlots(), six: defaultSixSlots(), solo: defaultSolo(), alwaysOnTop: true, nicknames: ["", "", "", "", "", ""], showNicknames: false };
   try {
     const raw = localStorage.getItem(PREFS_KEY);
     if (!raw) return fallback;
@@ -65,6 +67,7 @@ function loadPrefs(): Prefs {
       emblemStyle: p.emblemStyle === "ring" ? "ring" : "logo",
       plate: p.plate === "light" ? "light" : "dark",
       mode: p.mode === "team" || p.mode === "six" ? p.mode : "solo",
+      lastTeam: p.lastTeam === "six" || (p.lastTeam === undefined && p.mode === "six") ? "six" : "team",
       slots: Array.isArray(p.slots) && p.slots.length === 5 ? p.slots : fallback.slots,
       six: Array.isArray(p.six) && p.six.length === 6 && p.six.every((s) => SLOT_ROLE_CYCLE.includes(s?.role)) ? p.six : fallback.six,
       solo: p.solo && Array.isArray(p.solo.roles) ? p.solo : fallback.solo,
@@ -141,7 +144,7 @@ export function useWidget() {
       avoid: current.map((s) => s.heroKey).filter((k): k is string => !!k),
     });
     setPrefs((p) => ({ ...p, [teamKey]: next, currentMap: mapKey }));
-    setRollIds((ids) => ids.map((id, i) => (current[i].active && !current[i].locked ? id + 1 : id)));
+    setRollIds((ids) => ids.map((id, i) => (current[i]?.active && !current[i].locked ? id + 1 : id)));
     return true;
   };
 
@@ -213,7 +216,8 @@ export function useWidget() {
     setPlate: (plate: "dark" | "light") => setPrefs((p) => ({ ...p, plate })),
     setEmblemStyle: (emblemStyle: EmblemStyle) => setPrefs((p) => ({ ...p, emblemStyle })),
     mode: prefs.mode,
-    setMode: (mode: Mode) => setPrefs((p) => ({ ...p, mode })),
+    setMode: (mode: Mode) => setPrefs((p) => ({ ...p, mode, lastTeam: mode === "solo" ? p.lastTeam : mode })),
+    lastTeam: prefs.lastTeam,
     slots: teamSlots,
     solo: prefs.solo,
     alwaysOnTop: prefs.alwaysOnTop,
