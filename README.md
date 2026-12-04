@@ -35,7 +35,7 @@ Click **More info → Run anyway**. It only asks the first time.
 | Chevron right of the emblem | Open the panel |
 | ? in the top-left corner (hover) | Show every mouse action for the current mode |
 
-No hero is picked twice in one team. 六排 starts 2-2-2 and keeps its own team, separate from 五排. Your setup, locks and the last team are kept between launches.
+No hero is picked twice in one team. 六排 keeps its own team, separate from 五排. Every launch starts in Solo with the dark widget, and 六排 starts as 2-2-2; your 五排 team and Solo roles are kept.
 
 ### The panel
 
